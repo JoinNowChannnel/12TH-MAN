@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <title>12Th Man Vip™ | Official Telegram Channel</title>
+  <meta name="description" content="Join the 12Th Man Vip™ Telegram channel for cricket updates and match analysis.">
+  <style>
+    :root {
+      --gold: #ffd84d;
+      --gold2: #f5b91c;
+      --navy: #0b1021;
+      --muted: #c7ccda;
+      --green: #12b886;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: #fff; font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(ellipse at 50% 20%, #29200b 0%, #11131a 38%, #070910 100%);
+      padding-bottom: 112px;
+    }
+    .ticker {
+      background: #080b18; border-bottom: 1px solid rgba(255,216,77,.25);
+      padding: 16px 10px; text-align: center; color: #ffe58a;
+      font-size: 14px; font-weight: 800; letter-spacing: .5px;
+    }
+    .ticker span { color: #13c58b; margin-right: 8px; }
+    .wrap { width: min(100% - 28px, 650px); margin: 28px auto 30px; }
+    .hero, .benefits {
+      background: linear-gradient(150deg, #171d30 0%, #0c1326 60%, #090f20 100%);
+      border: 1px solid rgba(255,216,77,.28); border-radius: 34px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.42), inset 0 0 35px rgba(255,216,77,.035);
+    }
+    .hero { padding: 34px 22px 38px; text-align: center; }
+    .tag {
+      display: inline-block; max-width: 100%; padding: 10px 18px;
+      border: 1px solid rgba(255,216,77,.55); border-radius: 30px;
+      background: rgba(255,216,77,.10); color: #ffe58a;
+      font-size: 14px; font-weight: 800; line-height: 1.35;
+    }
+    .logo-wrap {
+      width: 228px; height: 228px; margin: 34px auto 24px; padding: 5px;
+      border-radius: 50%; background: linear-gradient(135deg, #fff1a0, #e5a900, #fff0a0);
+      box-shadow: 0 0 28px rgba(255,194,31,.35);
+    }
+    .logo-wrap img {
+      display: block; width: 100%; height: 100%; border-radius: 50%;
+      object-fit: cover; border: 4px solid #090d19;
+    }
+    h1 {
+      margin: 0; color: var(--gold); font-size: clamp(27px, 7vw, 36px);
+      letter-spacing: 1.4px; text-shadow: 0 2px 18px rgba(255,200,40,.2);
+    }
+    .subtitle {
+      margin: 12px 0 24px; color: #d6dbea; font-size: 17px;
+      font-weight: 800; letter-spacing: .4px; line-height: 1.45;
+    }
+    .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 auto 30px; }
+    .pill {
+      border: 1px solid #303a55; background: #111a30; color: #f5d979;
+      padding: 12px 16px; border-radius: 30px; font-size: 14px; font-weight: 800;
+    }
+    .pill.green { color: #65e0b7; border-color: #176d60; background: #0d302f; }
+    .pill.blue { color: #b8d5ff; }
+    .join {
+      display: flex; align-items: center; justify-content: center; gap: 14px;
+      width: 100%; min-height: 82px; padding: 18px 14px; border-radius: 26px;
+      color: #080b14; text-decoration: none; font-size: clamp(17px, 4.6vw, 23px);
+      font-weight: 900; letter-spacing: .5px;
+      background: linear-gradient(110deg, #ffe778, #ffd13c 55%, #f2b923);
+      box-shadow: 0 12px 30px rgba(255,194,31,.24);
+      transition: transform .18s ease, filter .18s ease;
+    }
+    .join:active { transform: scale(.98); filter: brightness(.96); }
+    .tg-icon {
+      display: inline-grid; place-items: center; flex: 0 0 36px;
+      width: 36px; height: 36px; border-radius: 50%; background: #080b14; color: #ffd84d;
+      font-size: 20px;
+    }
+    .note { margin: 20px 0 0; color: #d9c36a; font-size: 13px; font-weight: 700; line-height: 1.5; }
+    .benefits { margin-top: 28px; padding: 25px 22px; }
+    .benefits h2 { margin: 0 0 18px; color: #ffe58a; font-size: 22px; }
+    .benefit {
+      display: flex; gap: 13px; align-items: flex-start; padding: 16px 2px;
+      border-top: 1px solid rgba(255,255,255,.09); color: #e2e6f0; line-height: 1.5;
+    }
+    .benefit b { color: #fff0a8; }
+    .check { color: #22c995; font-size: 20px; font-weight: 900; }
+    .disclaimer {
+      color: #9da5b8; font-size: 11px; line-height: 1.5; text-align: center;
+      margin: 20px 10px 0;
+    }
+    .sticky {
+      position: fixed; z-index: 10; bottom: 0; left: 0; right: 0;
+      padding: 14px max(14px, env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+      background: rgba(7,10,19,.96); border-top: 1px solid rgba(255,216,77,.24);
+      backdrop-filter: blur(12px);
+    }
+    .sticky .join { min-height: 66px; border-radius: 20px; font-size: 19px; }
+    @media (max-width: 390px) {
+      .hero { padding: 28px 16px 30px; border-radius: 28px; }
+      .logo-wrap { width: 200px; height: 200px; }
+      .pill { padding: 10px 12px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ticker"><span>●</span> TODAY'S MATCH UPDATES ARE LIVE IN CHANNEL</div>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="tag">👑 12Th Man Vip™ — OFFICIAL TELEGRAM COMMUNITY</div>
+
+      <div class="logo-wrap">
+        <img src="assets/12thman-logo.webp" alt="12Th Man Vip logo">
+      </div>
+
+      <h1>12Th Man Vip™</h1>
+      <p class="subtitle">CRICKET PREDICTION &amp; MATCH ANALYSIS</p>
+
+      <div class="pills">
+        <div class="pill blue">🏏 Cricket Updates</div>
+        <div class="pill green">● Free Telegram Access</div>
+        <div class="pill">⚡ Match Analysis</div>
+      </div>
+
+      <a class="join" href="https://telegram.dog/+C4SnChmz42hiNmE1" target="_blank" rel="noopener noreferrer">
+        <span class="tg-icon">➤</span> JOIN TELEGRAM CHANNEL <span>➜</span>
+      </a>
+      <p class="note">🔒 Direct Telegram Link • No Login Required • Free to Join</p>
+    </section>
+
+    <section class="benefits">
+      <h2>✨ हमारे चैनल पर क्या मिलेगा?</h2>
+      <div class="benefit"><span class="check">✓</span><div><b>Cricket Match Updates</b><br>मैच से जुड़ी जरूरी अपडेट्स एक ही जगह।</div></div>
+      <div class="benefit"><span class="check">✓</span><div><b>Match Analysis</b><br>टीम और मैच से जुड़ी जानकारी व विश्लेषण।</div></div>
+      <div class="benefit"><span class="check">✓</span><div><b>Free Channel Access</b><br>Telegram चैनल से जुड़ना बिल्कुल मुफ्त है।</div></div>
+    </section>
+
+    <p class="disclaimer">Cricket analysis is for informational and entertainment purposes only. No prediction is guaranteed. Please follow applicable laws and play responsibly.</p>
+  </main>
+
+  <div class="sticky">
+    <a class="join" href="https://telegram.dog/+C4SnChmz42hiNmE1" target="_blank" rel="noopener noreferrer">
+      <span class="tg-icon">➤</span> JOIN TELEGRAM FREE
+    </a>
+  </div>
+</body>
+</html>
